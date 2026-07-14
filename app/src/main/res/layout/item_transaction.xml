@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:padding="16dp"
+    android:elevation="2dp">
+
+    <!-- 收支图标 -->
+    <View
+        android:id="@+id/viewTransactionIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="#E6E6FA"
+        android:gravity="center" />
+
+    <!-- 详情 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/tvTransactionCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="类别"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTransactionDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="描述"
+            android:textSize="14sp"
+            android:textColor="#808080"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvTransactionDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="日期"
+            android:textSize="12sp"
+            android:textColor="#B0B0B0"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- 金额 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/tvTransactionAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="¥0.00"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+       <TextView
+           android:id="@+id/tvTransactionAuto"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:text="自动记账"
+           android:textSize="12sp"
+           android:textColor="#9370DB"
+            android:background="#F0E6FF"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+           android:layout_marginTop="4dp"
+           android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>
